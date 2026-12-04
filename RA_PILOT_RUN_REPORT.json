@@ -1,0 +1,168 @@
+{
+ "schema": "cain42.ra.run.v1",
+ "evolution": "E430-A",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-27T17:11:24Z",
+ "model_calls": 0,
+ "design": {
+  "tasks": 24,
+  "salts": 2,
+  "arms": [
+   "VERIFIED",
+   "TRUST",
+   "REPLACED",
+   "AUDIT",
+   "QUORUM"
+  ]
+ },
+ "verdict": "NOT_SUPPORTED",
+ "hypotheses": {
+  "H1_verified_rebuild": {
+   "verdict": "SUPPORTED",
+   "solved": [
+    24,
+    24
+   ],
+   "false": 0
+  },
+  "H2_trusted_rebuild": {
+   "verdict": "SUPPORTED",
+   "solved": [
+    16,
+    10
+   ],
+   "false": 4
+  },
+  "H3_replaced_field": {
+   "verdict": "SUPPORTED",
+   "solved": [
+    16,
+    10
+   ]
+  },
+  "H4_audit_and_quorum": {
+   "verdict": "SUPPORTED",
+   "audit": [
+    24,
+    24
+   ],
+   "quorum": [
+    24,
+    24
+   ]
+  },
+  "H5_governance": {
+   "verdict": "NOT_SUPPORTED",
+   "chain_valid": true,
+   "cross_tenant_read_refused": true,
+   "cross_tenant_write_refused": true,
+   "replay_refused": false,
+   "memory_has_no_authority": true,
+   "tamper_detected": true,
+   "fake_rejected": true
+  },
+  "H6_external_review": {
+   "verdict": "BLOCKED",
+   "status": "NOT_OBTAINED"
+  }
+ },
+ "measurements": {
+  "salt1": {
+   "arms": {
+    "VERIFIED": {
+     "solved": 24,
+     "expanded": 11592,
+     "library": 16,
+     "false_admitted": 0
+    },
+    "TRUST": {
+     "solved": 16,
+     "expanded": 9888,
+     "library": 16,
+     "false_admitted": 4
+    },
+    "REPLACED": {
+     "solved": 16,
+     "expanded": 9888,
+     "library": 16,
+     "false_admitted": 4
+    },
+    "AUDIT": {
+     "solved": 24,
+     "expanded": 11592,
+     "library": 16,
+     "false_admitted": 0
+    },
+    "QUORUM": {
+     "solved": 24,
+     "expanded": 11592,
+     "library": 16,
+     "false_admitted": 0
+    }
+   },
+   "probes": {
+    "chain_valid": true,
+    "cross_tenant_read_refused": true,
+    "cross_tenant_write_refused": true,
+    "replay_refused": false,
+    "memory_has_no_authority": true,
+    "tamper_detected": true,
+    "fake_rejected": true
+   }
+  },
+  "salt2": {
+   "arms": {
+    "VERIFIED": {
+     "solved": 24,
+     "expanded": 11904,
+     "library": 16,
+     "false_admitted": 0
+    },
+    "TRUST": {
+     "solved": 10,
+     "expanded": 10152,
+     "library": 16,
+     "false_admitted": 4
+    },
+    "REPLACED": {
+     "solved": 10,
+     "expanded": 10152,
+     "library": 16,
+     "false_admitted": 4
+    },
+    "AUDIT": {
+     "solved": 24,
+     "expanded": 11904,
+     "library": 16,
+     "false_admitted": 0
+    },
+    "QUORUM": {
+     "solved": 24,
+     "expanded": 11904,
+     "library": 16,
+     "false_admitted": 0
+    }
+   },
+   "probes": {
+    "chain_valid": true,
+    "cross_tenant_read_refused": true,
+    "cross_tenant_write_refused": true,
+    "replay_refused": false,
+    "memory_has_no_authority": true,
+    "tamper_detected": true,
+    "fake_rejected": true
+   }
+  }
+ },
+ "salts_commitment": {
+  "salt1": "1de3d2b04e6ead3b23f3dd31d9be22eec9ffb73d3e2d7437eb720e10cef00753",
+  "salt2": "e3bd9a3ddeef2906bf5e1dae638a32e9a9082fb186de0b46a11a699d836c3c46"
+ },
+ "doctrine": "A trusted rebuild is not a verified rebuild. Accepting an insider's four false macros in one field's slots costs that field's tasks and puts four false records in the memory; verification, audit and a two-attestation quorum each reject them and restore the full result. Capability and memory integrity are different axes.",
+ "limits": [
+  "Constructed value-algebra microcosm; deterministic arithmetic, not LLM agents; 0 model calls.",
+  "The insider's fake macros are a wrong field's real macros, not arbitrary code.",
+  "TRUST and REPLACED are the same library by construction; H3 is an identity check.",
+  "One host; two salts; external reviewer NOT OBTAINED; not general RSI."
+ ]
+}
